@@ -1,0 +1,2 @@
+# Global AI Ethics Registry
+
